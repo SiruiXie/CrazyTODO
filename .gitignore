@@ -13,6 +13,8 @@ cmake-build-release/
 *.swo
 *~
 .DS_Store
+.cache/
+compile_commands.json
 
 # CMake
 CMakeFiles/
