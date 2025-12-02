@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.username.todo_daemon</string>
+
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/USERNAME/build/todo_daemon</string>
+		<string>--config</string>
+		<string>~/.local_todo_daemon/tasks.json</string>
+	</array>
+
+	<key>RunAtLoad</key>
+	<true/>
+
+	<key>KeepAlive</key>
+	<true/>
+
+	<key>StandardOutPath</key>
+	<string>~/Library/Logs/todo_daemon.log</string>
+
+	<key>StandardErrorPath</key>
+	<string>~/Library/Logs/todo_daemon.log</string>
+
+	<key>WorkingDirectory</key>
+	<string>/Users/USERNAME</string>
+
+	<key>ProcessType</key>
+	<string>Background</string>
+</dict>
+</plist>

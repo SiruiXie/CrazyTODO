@@ -1,0 +1,43 @@
+# Clangd configuration for CrzyTODO project
+
+CompileFlags:
+  CompilationDatabase: build
+  Add:
+    - "-std=c++17"
+    - "-fPIC"
+    - "-D__APPLE__"
+    - "-D__MACH__"
+    - "-DQT_CORE_LIB"
+    - "-DQT_GUI_LIB"
+    - "-DQT_NETWORK_LIB"
+    - "-DQT_WIDGETS_LIB"
+    - "-DQT_NO_DEBUG"
+  Remove:
+    - "-isysroot"
+    - "-mmacosx-version-min"
+
+Index:
+  Background: Build
+  Priority: Normal
+
+Hover:
+  ShowAKA: true
+
+InlayHints:
+  Enabled: true
+  ParameterHints: true
+  TypeHints: true
+  DeducedTypes: true
+
+Diagnostics:
+  ClangTidy:
+    Add:
+      - "readability-*"
+      - "modernize-*"
+      - "performance-*"
+      - "bugprone-*"
+    Remove:
+      - "readability-magic-numbers"
+      - "cppcoreguidelines-avoid-magic-numbers"
+      - "misc-unused-parameters"
+      - "readability-identifier-length"

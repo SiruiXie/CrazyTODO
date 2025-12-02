@@ -1,0 +1,39 @@
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+*.app/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Binaries and libraries
+*.o
+*.a
+*.so
+*.dylib
+
+# Temporary files
+*.tmp
+*.log
+
+# User-specific files
+.local_todo_daemon/
+
+# Ignore all Markdown docs except the main README.md
+*.md
+!README.md
